@@ -1,0 +1,53 @@
+{
+  "plugins": {
+    "allow": [
+      "memory-plugin",
+      "bldg-server",
+      "google",
+      "memory-core"
+    ],
+    "entries": {
+      "google": {
+        "enabled": true
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": "google/gemini-3-flash-preview",
+      "models": {
+        "google/gemini-3-flash-preview": {
+          "alias": "flash"
+        },
+        "google/gemini-3-pro-preview": {
+          "alias": "pro"
+        }
+      },
+      "heartbeat": {
+        "every": "0",
+        "target": "last"
+      }
+    }
+  },
+  "gateway": {
+    "http": {
+      "endpoints": {
+        "responses": {
+          "enabled": true
+        }
+      }
+    },
+    "auth": {
+      "token": "REPLACE_WITH_GATEWAY_TOKEN"
+    },
+    "controlUi": {
+      "allowedOrigins": [
+        "*"
+      ]
+    }
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.4.24",
+    "lastTouchedAt": "2026-04-24T00:00:00.000Z"
+  }
+}

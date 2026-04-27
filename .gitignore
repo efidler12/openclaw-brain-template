@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+sprite CLI instructions.png
+data/openclaw.json
+data/staging/
+data/devices/
+data/logs/config-audit.jsonl
+data/quality-test-outputs/

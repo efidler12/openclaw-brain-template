@@ -1,0 +1,10 @@
+{
+  "id": "{{AGENT_ID}}",
+  "name": "{{AGENT_NAME}}",
+  "description": "{{DESCRIPTION}}",
+  "model": "gemini-3-pro-preview",
+  "created": "{{ISO_DATE}}",
+  "status": "pending",
+  "created_by": "brain",
+  "data_seed": []
+}
