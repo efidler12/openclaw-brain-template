@@ -1,4 +1,30 @@
 {
   "version": 1,
-  "jobs": []
+  "jobs": [
+    {
+      "id": "{{NIGHTLY_JOB_ID}}",
+      "agentId": "main",
+      "sessionKey": "agent:main:main",
+      "name": "Nightly Execution Window (Daily)",
+      "enabled": true,
+      "createdAtMs": 0,
+      "schedule": {
+        "kind": "cron",
+        "expr": "{{NIGHTLY_CRON_EXPR}}",
+        "tz": "UTC"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "Start Nightly Execution Window.\n\nCONSTRAINTS (Defensive Budgeting):\n- MAX 15 MINUTES per task. If not finished, save progress and flag as \"Incomplete - Time Limit\".\n- MAX 20 RESULTS/ITEMS for any open-ended extraction (leads, research links, etc).\n\n1. Triage: Identify the TOP 2 highest priority unblocked NON-CODE tasks (copy, strategy, docs, research, schema, user-research) for the current active milestone.\n2. Sequential Build: For EACH of the 2 tasks:\n   - Identify task type.\n   - Read quality-guide/global.md AND the specific quality-guide/<type>.md.\n   - Build the deliverable following those rules AND the CONSTRAINTS above.\n   - Save to overnight-outputs/.\n3. Log: Append entries to flight-log.jsonl for each task.\n4. Final Summary:\n   - Report results here in chat.\n   - ALSO create/update overnight-outputs/NIGHTLY_REPORT.md with a summary of work, guides used, and any blockers."
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "webchat",
+        "to": "openclaw-control-ui"
+      },
+      "state": {}
+    }
+  ]
 }

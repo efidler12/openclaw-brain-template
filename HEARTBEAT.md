@@ -1,5 +1,3 @@
-# HEARTBEAT.md
+# Heartbeat Checklist
 
-# Keep this file empty (or with only comments) to skip heartbeat API calls.
-
-# Add tasks below when you want the agent to check something periodically.
+_Nothing configured yet. Add checks as needed._
