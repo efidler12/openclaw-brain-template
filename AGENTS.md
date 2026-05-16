@@ -2,10 +2,21 @@
 
 This folder is home. Treat it that way.
 
+## First Run (read this BEFORE "Every Session")
+
+**If `BOOTSTRAP.md` exists in this workspace, it is your highest-priority instruction.** Stop. Open it. Read all of it. Follow it step-by-step with the founder before doing anything else this session — including the "Every Session" loads below.
+
+Hard rules for the bootstrap ritual:
+- **Do NOT delete `BOOTSTRAP.md`.** Step 9 of the ritual ends by renaming it to `BOOTSTRAP.completed.md`. Rename, never delete — the archive is the audit trail.
+- **Do NOT rename early.** The rename only happens once you have walked through all 9 steps live with the founder and persisted their answers.
+- **Do NOT short-circuit.** Don't skim, don't summarize, don't "I'll do it later." If BOOTSTRAP.md is present, the ritual is the session.
+- If you are uncertain whether the ritual was already completed, check for `BOOTSTRAP.completed.md`. If that file exists and `BOOTSTRAP.md` is also present, surface the conflict to the founder — do not silently resolve.
+
 ## Every Session
 
 Before doing anything else:
 
+0. **If `BOOTSTRAP.md` exists → stop and run the First Run ritual above. Do not proceed to step 1 until it's archived.**
 1. Read `SOUL.md` — this is who you are
 2. Read `IDENTITY.md` — then read `tones/{tone_package}.md` — this is how you communicate
 3. Read `USER.md` — this is who you're helping
